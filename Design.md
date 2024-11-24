@@ -22,6 +22,7 @@ ForEachArea-->|Loop|ToChar-->CacheChar-->ForEachArea-->|End loop|Return-->End
 
 ## Overview
 * `Asciimage` class: Class to store ASCII art data generated from image.
+* `AsciiConverter` class: Class to convert image to ASCII art data.
 
 ## `Asciimage` Data Structure
 ### Members
@@ -38,3 +39,9 @@ ForEachArea-->|Loop|ToChar-->CacheChar-->ForEachArea-->|End loop|Return-->End
 |`ToList()`|`List<string>`|Return ASCII art as `List<string>`.<br>Same as getting `Ascii` member.|
 |`ToString()`|`string`|Return ASCII art as `string`.<br>Same as `Ascii` member joined with `'\n'`.|
 |`ToString(string separator)`<br>`ToString(char separator)`|`string`|Return ASCII art as `string`.<br>Same as `Ascii` member joined with `separator` argument.|
+
+## `AsciiConverter` Data Structure
+
+### Members
+
+### Methods

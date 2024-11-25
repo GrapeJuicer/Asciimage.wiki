@@ -21,10 +21,10 @@ ForEachArea-->|Loop|ToChar-->CacheChar-->ForEachArea-->|End loop|Return-->End
 # Data Structures
 
 ## Overview
-* `Asciimage` class: Class to store ASCII art data generated from image.
-* `AsciiConverter` class: Class to convert image to ASCII art data.
+* `AsciiMat` class: Class to store ASCII art data generated from image.
+* `Asciimage` class: Class to store source image and convert image to ASCII art data.
 
-## `Asciimage` Data Structure
+## `AsciiMat` Data Structure
 ### Members
 |Name|Type|Description|
 |:---|:---|:--|
@@ -36,12 +36,29 @@ ForEachArea-->|Loop|ToChar-->CacheChar-->ForEachArea-->|End loop|Return-->End
 ### Methods
 |Name|Return Type|Description|
 |:---|:---|:--|
-|`ToList()`|`List<string>`|Return ASCII art as `List<string>`.<br>Same as getting `Ascii` member.|
+|AsciiMat(List<string>)|Constructor|`AsciiMat` constructor. List must have same length strings.|
 |`ToString()`|`string`|Return ASCII art as `string`.<br>Same as `Ascii` member joined with `'\n'`.|
-|`ToString(string separator)`<br>`ToString(char separator)`|`string`|Return ASCII art as `string`.<br>Same as `Ascii` member joined with `separator` argument.|
+|`ToString(string s)`<br>`ToString(char c)`|`string`|Return ASCII art as `string`.<br>Same as `Ascii` member joined with `s`/`c` argument.|
+|`AsciiMat[int row, int column]`|`char`|Retrurn specified position character.|
 
-## `AsciiConverter` Data Structure
-
+## `Asciimage` Data Structure
 ### Members
+|Name|Type|Description|
+|:---|:---|:--|
+|`Mat`|`OpenCvSharp.Mat`|image data.|
 
 ### Methods
+|Name|Return Type|Description|
+|:---|:---|:--|
+|AsciiMat(OpenCvSharp.Mat)|Constructor|`AsciiMat` constructor. List must have same length strings.|
+|Generate(int width, int height, string characters, ColorMode colorMode)|AsciiMat|Generate ASCII art from image given in constructor.|
+
+## `ColorMode` Data Structure
+```cs
+public enum ColorMode
+{
+    Monochrome,
+    Grayscale,
+    Color,
+}
+```

@@ -57,7 +57,7 @@ ForEachArea-->|Loop|ToChar-->CacheChar-->ForEachArea-->|End loop|Return-->End
 ```cs
 public enum ColorMode
 {
-    Monochrome,
+    Binary,
     Grayscale,
     Color,
 }

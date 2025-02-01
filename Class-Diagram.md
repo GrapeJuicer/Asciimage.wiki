@@ -2,15 +2,16 @@
 ```mermaid
 classDiagram
 namespace Brush {
-class IFB {
+class IFontBrush {
 <<interface>>
 +FontInfo : SKFontInfo*
 +Height : int*
 +GetLineString() string*
 }
-class GSFBTemplate {
+
+class BaseGridSegmentedFontBrush {
 <<abstract>>
-+GSFBTemplate(SKFont font, Dictionary&lt;SegmentCount, CharacterAreaMap&gt; characterAreas, SKSize? characterRatio = null)
++BaseGridSegmentedFontBrush(SKFont font, Dictionary&lt;SegmentCount, CharacterAreaMap&gt; characterAreas, SKSize? characterRatio = null)
 +FontInfo : SKFontInfo
 +GetLineString() string
 +CharacterAreas : Dictionary<SegmentCount, CharacterAreaMap>
@@ -34,24 +35,24 @@ class CharacterAreaMap {
 +AbsoluteAreaMap : Dictionary&lt;string, double[,]&gt;
 +CalculateRelativeAreaMap(Dictionary&lt;string, double[,]&gt; abnsoluteAreaMap) Dictionary&lt;string, double[,]&gt;$
 }
-class GSFB {
-+GSFB(SKFont font, IEnumerable&lt;string&gt; characters, IEnumerable&lt;SegmentCount&gt;? segmentSizes = null)
+class GridSegmentedFontBrush {
++GridSegmentedFontBrush(SKFont font, IEnumerable&lt;string&gt; characters, IEnumerable&lt;SegmentCount&gt;? segmentSizes = null)
 -CalculateSegmentArea(SKBitmap bitmap, SegmentCount segmentSize) double[,]
 }
-class SixelFB {
-+SixelFB()
+class SixelFontBrush {
++SixelFontBrush()
 +FontInfo : SKFontInfo
 +GetLineString() string
 }
 }
 
 namespace Core {
-  class Asci {
+  class Asciimage {
     <<static>>
-    +Generate(SKBitmap bitmap, IFB brush, SegmentCount count, AsciCfg config) AsciMat$
-    +Generate(SKBitmap bitmap, IFB brush, AsciCfg config) AsciMat$
+    +Generate(SKBitmap bitmap, IFontBrush brush, SegmentCount count, AsciimageConfig config) AsciiMat$
+    +Generate(SKBitmap bitmap, IFontBrush brush, AsciimageConfig config) AsciiMat$
   }
-  class AsciMat {
+  class AsciiMat {
     +Width : int
     +Height : int
     +ToString() string
@@ -59,12 +60,12 @@ namespace Core {
 }
 
 direction BT
-IFB <|.. GSFBTemplate
-SegmentCount "*" <-- "1" GSFBTemplate
-CharacterAreaMap "*" <-- "1" GSFBTemplate
+IFontBrush <|.. BaseGridSegmentedFontBrush
+SegmentCount "*" <-- "1" BaseGridSegmentedFontBrush
+CharacterAreaMap "*" <-- "1" BaseGridSegmentedFontBrush
 SegmentCount "1" <-- "1" CharacterAreaMap
-GSFBTemplate <|-- GSFB
-IFB <|.. SixelFB
-IFB <.. Asci
+GSFBTemplate <|-- GridSegmentedFontBrush
+IFontBrush <|.. SixelFontBrush
+IFontBrush <.. Asciimage
 
 ```

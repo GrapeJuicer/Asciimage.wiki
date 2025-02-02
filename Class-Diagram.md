@@ -64,7 +64,7 @@ IFontBrush <|.. BaseGridSegmentedFontBrush
 SegmentCount "*" <-- "1" BaseGridSegmentedFontBrush
 CharacterAreaMap "*" <-- "1" BaseGridSegmentedFontBrush
 SegmentCount "1" <-- "1" CharacterAreaMap
-GSFBTemplate <|-- GridSegmentedFontBrush
+BaseGridSegmentedFontBrush <|-- GridSegmentedFontBrush
 IFontBrush <|.. SixelFontBrush
 IFontBrush <.. Asciimage
 

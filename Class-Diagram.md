@@ -5,7 +5,7 @@ namespace Brush {
 class IFontBrush {
 <<interface>>
 +FontInfo : SKFontInfo*
-+GetLineString() string*
++GetLineString(SKBitmap bitmap, SKRect area) string*
 }
 
 class BaseGridSegmentedFontBrush {

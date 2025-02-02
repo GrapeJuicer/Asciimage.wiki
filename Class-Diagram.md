@@ -5,7 +5,6 @@ namespace Brush {
 class IFontBrush {
 <<interface>>
 +FontInfo : SKFontInfo*
-+Height : int*
 +GetLineString() string*
 }
 

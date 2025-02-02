@@ -13,7 +13,7 @@ class BaseGridSegmentedFontBrush {
 +BaseGridSegmentedFontBrush(SKFont font, Dictionary&lt;SegmentCount, CharacterAreaMap&gt; characterAreas, SKSize? characterRatio = null)
 +FontInfo : SKFontInfo
 +GetLineString() string
-+CharacterAreas : Dictionary<SegmentCount, CharacterAreaMap>
++CharacterAreas : Dictionary&lt;SegmentCount, CharacterAreaMap&gt;
 +CharacterRatio : SKSize
 +GetSegmentCharacter() string
 }

@@ -13,3 +13,4 @@
 当社のプライバシーポリシーについてご質問がある場合は、以下までご連絡ください。
 - **担当者**: ぶどうじゅーす / GrapeJuicer
 - **メールアドレス**: Dev.Grape@outlook.jp
+- **X**: [@G_HaC](https://x.com/G__HaC)

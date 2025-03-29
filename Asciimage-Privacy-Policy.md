@@ -1,5 +1,3 @@
-# Asciimage Privacy Policy
-
 This tool prioritizes the protection of user privacy and operates based on the following policy.
 
 ## Information Collection

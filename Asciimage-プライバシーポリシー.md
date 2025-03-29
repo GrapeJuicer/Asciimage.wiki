@@ -1,4 +1,4 @@
-[English](#)
+[English version is here](https://github.com/GrapeJuicer/Asciimage/wiki/Asciimage-Privacy-Policy)
 
 本ツールは、お客様のプライバシー保護を最優先に考え、以下の方針に基づいて運営が行われます。
 
